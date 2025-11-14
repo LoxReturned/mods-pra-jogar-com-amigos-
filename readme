@@ -1,0 +1,30 @@
+# Minecraft NVIDIA Mod Installer
+
+Instalador automático de mods otimizados para placas NVIDIA, com detecção automática de GPU, extração automática e instalação na pasta `mods`.
+
+Este instalador foi criado para facilitar o processo de instalação dos mods necessários para rodar shaders e otimizações NVIDIA no Minecraft.
+
+---
+
+## 🚀 Funcionalidades
+
+- Detecta automaticamente a GPU (NVIDIA / AMD / Intel)
+- Instala automaticamente na pasta `.minecraft/mods`
+- Pergunta o caminho caso seja personalizado
+- Baixa o pacote de mods direto pelo GitHub Releases
+- Extrai automaticamente usando:
+  - 7-Zip (se instalado)
+  - WinRAR (se instalado)
+- Verificação de compatibilidade com a GPU
+- Alerta se a GPU não for NVIDIA (Nvidium incompatível)
+
+---
+
+## 📦 Download
+
+Vá até a aba **Releases**:
+
+👉 https://github.com/SEU_USUARIO/minecraft-nvidia-mod-installer/releases
+
+Baixe o arquivo:
+
