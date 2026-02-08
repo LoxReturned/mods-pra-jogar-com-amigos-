@@ -1,34 +1,27 @@
-# Minecraft NVIDIA Mod Installer
+# App de Otimização
 
-Instalador automático de mods otimizados para placas NVIDIA, com detecção automática de GPU, extração automática e instalação na pasta `mods`.
-
-Este instalador foi criado para facilitar o processo de instalação dos mods necessários para rodar shaders e otimizações NVIDIA no Minecraft.
-
----
+Aplicativo simples de linha de comando para demonstrar otimização com gradiente descendente.
 
 ## 🚀 Funcionalidades
 
-- Detecta automaticamente a GPU (NVIDIA / AMD / Intel)
-- Instala automaticamente na pasta `.minecraft/mods`
-- Pergunta o caminho caso seja personalizado
-- Baixa o pacote de mods direto pelo GitHub Releases
-- Extrai automaticamente usando:
-  - 7-Zip (se instalado)
-  - WinRAR (se instalado)
-- Verificação de compatibilidade com a GPU
-- Alerta se a GPU não for NVIDIA (Nvidium incompatível)
+- Otimiza funções clássicas (quadrática e Rosenbrock)
+- Permite definir ponto inicial, passo e número de iterações
+- Exibe o valor inicial e o valor final da função
 
----
+## ▶️ Como usar
 
-## 📦 Download
+Execute com Python 3:
 
-Vá até a aba **Releases**:
+```bash
+python optimizer_app.py --function quadratic --start 0 0 --step 0.1 --iterations 200
+```
 
-👉 https://github.com/SEU_USUARIO/minecraft-nvidia-mod-installer/releases
+Para a função de Rosenbrock:
 
-Baixe o arquivo:
+```bash
+python optimizer_app.py --function rosenbrock --start -1 1 --step 0.001 --iterations 20000
+```
 
-https://www.mediafire.com/file/mdykwvyyejmtgvb/mods_%2528nvidia%2529.rar/file
+## ℹ️ Observações
 
-e coloque na mesma pasta que o instalador
-
+O app é educativo e não depende de bibliotecas externas.
