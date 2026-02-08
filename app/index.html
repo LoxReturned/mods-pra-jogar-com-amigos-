@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova Forge - Otimizador Windows Extremo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero__content">
+        <span class="badge">Windows Optimizer Suite</span>
+        <h1>Nova Forge</h1>
+        <p>
+          Um hub de otimização profunda para Windows com diagnósticos inteligentes, modos extremos e
+          automações cuidadosas. Visual premium, telemetria local e foco total em desempenho.
+        </p>
+        <div class="hero__actions">
+          <button class="btn primary">Iniciar Otimização</button>
+          <button class="btn ghost">Criar Perfil</button>
+        </div>
+        <div class="hero__stats">
+          <div>
+            <strong>+42%</strong>
+            <span>FPS médio estimado</span>
+          </div>
+          <div>
+            <strong>18</strong>
+            <span>Rotas de otimização</span>
+          </div>
+          <div>
+            <strong>4</strong>
+            <span>Modos extremos</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__panel">
+        <h3>Reconhecimento de Hardware</h3>
+        <div class="hardware" id="hardware">
+          <div class="hardware__item">
+            <span>CPU</span>
+            <strong id="cpu">Detectando...</strong>
+          </div>
+          <div class="hardware__item">
+            <span>Memória</span>
+            <strong id="ram">Detectando...</strong>
+          </div>
+          <div class="hardware__item">
+            <span>GPU</span>
+            <strong id="gpu">Detectando...</strong>
+          </div>
+          <div class="hardware__item">
+            <span>Sistema</span>
+            <strong id="os">Detectando...</strong>
+          </div>
+        </div>
+        <div class="temperature">
+          <span>Termal & energia</span>
+          <div class="temperature__bar">
+            <div class="temperature__fill" style="width: 68%"></div>
+          </div>
+          <small>Monitoramento em tempo real habilitado</small>
+        </div>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <div class="card__header">
+          <h2>Rotas Inteligentes</h2>
+          <span class="pill">Recomendado</span>
+        </div>
+        <p>
+          Ajustes automatizados para drivers, serviços e rede. Todas as alterações são auditadas e podem
+          ser revertidas a qualquer momento.
+        </p>
+        <ul class="feature-list">
+          <li>Sincronização de drivers e otimizações NV/AMD</li>
+          <li>Benchmark local com comparação histórica</li>
+          <li>Boost de cache de shaders e DirectX</li>
+          <li>Equilíbrio de processos em segundo plano</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <div class="card__header">
+          <h2>Modos Super Extremos</h2>
+          <span class="pill danger">Cuidado</span>
+        </div>
+        <p>
+          Para usuários avançados. Estes modos podem desativar serviços críticos, alterar políticas de
+          energia e impactar estabilidade. Use com responsabilidade.
+        </p>
+        <div class="extreme-list">
+          <label class="toggle">
+            <input type="checkbox" />
+            <span></span>
+            <div>
+              <strong>Phantom Latency Zero</strong>
+              <small>Remove timers de alta latência e foca em input competitivo.</small>
+            </div>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" />
+            <span></span>
+            <div>
+              <strong>Quantum Debloat</strong>
+              <small>Desativa serviços de telemetria, indexação e widgets.</small>
+            </div>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" />
+            <span></span>
+            <div>
+              <strong>Kernel Overdrive</strong>
+              <small>Ajustes profundos no scheduler e prioridades do sistema.</small>
+            </div>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" />
+            <span></span>
+            <div>
+              <strong>Cooling Override X</strong>
+              <small>Desbloqueia perfis agressivos de ventoinha e energia.</small>
+            </div>
+          </label>
+        </div>
+        <div class="warning">
+          <strong>⚠️ Aviso crítico:</strong>
+          Estas opções podem causar instabilidade. Crie um ponto de restauração antes de aplicar.
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card__header">
+          <h2>Centro de Controle</h2>
+          <span class="pill">Live</span>
+        </div>
+        <div class="control-grid">
+          <div class="control">
+            <span>Modo Energia</span>
+            <strong>Performance Máxima</strong>
+          </div>
+          <div class="control">
+            <span>Boost de rede</span>
+            <strong>QoS Gamer</strong>
+          </div>
+          <div class="control">
+            <span>Latência USB</span>
+            <strong>0.5ms</strong>
+          </div>
+          <div class="control">
+            <span>GPU Sync</span>
+            <strong>Frame Gen + Reflex</strong>
+          </div>
+        </div>
+        <button class="btn secondary">Executar diagnóstico</button>
+      </section>
+
+      <section class="card">
+        <div class="card__header">
+          <h2>Perfis & Automação</h2>
+          <span class="pill">Custom</span>
+        </div>
+        <p>
+          Crie perfis de otimização por jogo, stream ou trabalho. Automatize ações ao detectar um
+          executável específico.
+        </p>
+        <div class="profile">
+          <div>
+            <strong>Perfil: Competitive FPS</strong>
+            <small>Ativo em Valorant, CS2, Apex</small>
+          </div>
+          <button class="btn ghost">Editar</button>
+        </div>
+        <div class="profile">
+          <div>
+            <strong>Perfil: Stream Creator</strong>
+            <small>Encoder dedicado e priorização de áudio</small>
+          </div>
+          <button class="btn ghost">Editar</button>
+        </div>
+      </section>
+    </main>
+
+    <section class="credits">
+      <div>
+        <h3>Créditos</h3>
+        <p>
+          Inspirado em Lina Tweaks. Este painel é um conceito visual para demonstrar fluxos de otimização
+          e não executa alterações reais no sistema.
+        </p>
+      </div>
+      <div class="credits__actions">
+        <button class="btn ghost">Ver documentação</button>
+        <button class="btn primary">Exportar relatório</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
